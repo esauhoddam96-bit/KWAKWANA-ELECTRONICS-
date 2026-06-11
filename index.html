@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kwakwana Electronics | Second-hand Computers, Phones & Hard Drives</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+    }
+    .cover {
+      background: linear-gradient(135deg, #1e3c72, #2a5298, #7e8ba3);
+      padding: 3rem 1rem;
+      text-align: center;
+      color: white;
+      border-radius: 0 0 2rem 2rem;
+    }
+    .cover h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    .tagline {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      opacity: 0.9;
+    }
+    .btn {
+      background: #ffd700;
+      color: #1e3c72;
+      padding: 0.8rem 1.8rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin: 0.5rem;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffed4e;
+      transform: scale(1.05);
+    }
+    .container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .card {
+      background: white;
+      border-radius: 1.5rem;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .card h2 {
+      color: #1e3c72;
+      margin-bottom: 1.5rem;
+      border-bottom: 3px solid #ffd700;
+      padding-bottom: 0.5rem;
+    }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin: 1rem 0;
+    }
+    .product-item {
+      background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+      padding: 1.5rem;
+      border-radius: 1rem;
+      border-left: 5px solid #2a5298;
+      transition: transform 0.3s;
+    }
+    .product-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .product-icon {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .product-item h3 {
+      color: #1e3c72;
+      margin-bottom: 0.5rem;
+    }
+    .product-item p {
+      color: #555;
+      font-size: 0.95rem;
+      margin: 0.3rem 0;
+      line-height: 1.5;
+    }
+    .price {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #2a5298;
+      margin: 1rem 0;
+      padding: 0.5rem;
+      background: #fff9e6;
+      border-radius: 0.5rem;
+    }
+    .whatsapp-btn {
+      background: #25D366;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 50px;
+      font-size: 1rem;
+      font-weight: bold;
+      width: 100%;
+      cursor: pointer;
+      margin-top: 1rem;
+      transition: all 0.3s;
+    }
+    .whatsapp-btn:hover {
+      background: #1eca4b;
+      transform: scale(1.02);
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin: 1rem 0;
+    }
+    .contact-card {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      padding: 1.5rem;
+      border-radius: 1rem;
+      text-align: center;
+      color: white;
+    }
+    .contact-card strong {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+    }
+    .contact-card a {
+      color: #ffd700;
+      font-weight: bold;
+      text-decoration: none;
+      display: block;
+      margin-top: 0.5rem;
+    }
+    .delivery-info {
+      background: #e8f5e9;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      border-left: 4px solid #4caf50;
+      margin: 1rem 0;
+    }
+    .delivery-info h3 {
+      color: #2e7d32;
+      margin-bottom: 0.5rem;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+    .feature {
+      padding: 1rem;
+      background: #f5f5f5;
+      border-radius: 0.8rem;
+      text-align: center;
+    }
+    .feature strong {
+      color: #2a5298;
+    }
+    footer {
+      background: #1e3c72;
+      color: #ecf0f1;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+      border-radius: 1rem 1rem 0 0;
+    }
+    @media (max-width: 600px) {
+      .cover h1 { font-size: 2rem; }
+      .tagline { font-size: 1rem; }
+      .products-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="cover">
+  <h1>⚡ KWAKWANA ELECTRONICS</h1>
+  <div class="tagline">Quality Second-hand Electronics for Everyone</div>
+  <p>💻 Computers • 💾 Hard Drives • 📱 Phones</p>
+  <p>🚚 FREE DELIVERY – Luanar Campus (Area 36, 22, 24)</p>
+  <a href="#products" class="btn">📋 View Products</a>
+  <a href="#contact" class="btn">📞 Order Now</a>
+</div>
+
+<div class="container">
+  <div class="card" id="products">
+    <h2>⚡ Our Products</h2>
+    <div class="products-grid">
+      
+      <!-- Computers -->
+      <div class="product-item">
+        <div class="product-icon">💻</div>
+        <h3>Desktop Computers</h3>
+        <p>✓ Core i5/i7 Processors</p>
+        <p>✓ 4GB - 16GB RAM</p>
+        <p>✓ 500GB - 1TB Storage</p>
+        <p>✓ All tested & working</p>
+        <div class="price">K15,000 - K40,000</div>
+        <button class="whatsapp-btn" onclick="orderProduct('Desktop Computer')">📱 Order via WhatsApp</button>
+      </div>
+
+      <!-- Laptops -->
+      <div class="product-item">
+        <div class="product-icon">💼</div>
+        <h3>Laptops</h3>
+        <p>✓ HP, Dell, Lenovo, Asus</p>
+        <p>✓ Core i5/i7 Processors</p>
+        <p>✓ 8GB - 16GB RAM</p>
+        <p>✓ Excellent Condition</p>
+        <div class="price">K20,000 - K60,000</div>
+        <button class="whatsapp-btn" onclick="orderProduct('Laptop')">📱 Order via WhatsApp</button>
+      </div>
+
+      <!-- Gaming PCs -->
+      <div class="product-item">
+        <div class="product-icon">🎮</div>
+        <h3>Gaming Computers</h3>
+        <p>✓ High Performance</p>
+        <p>✓ 16GB - 32GB RAM</p>
+        <p>✓ Graphics Cards</p>
+        <p>✓ Ready to play</p>
+        <div class="price">K50,000 - K100,000</div>
+        <button class="whatsapp-btn" onclick="orderProduct('Gaming Computer')">📱 Order via WhatsApp</button>
+      </div>
+
+      <!-- Hard Drives -->
+      <div class="product-item">
+        <div class="product-icon">💾</div>
+        <h3>Hard Drives</h3>
+        <p>✓ 500GB - 2TB Capacity</p>
+        <p>✓ Internal & External</p>
+        <p>✓ Fast & Reliable</p>
+        <p>✓ All working perfectly</p>
+        <div class="price">K3,000 - K15,000</div>
+        <button class="whatsapp-btn" onclick="orderProduct('Hard Drive')">📱 Order via WhatsApp</button>
+      </div>
+
+      <!-- Phones -->
+      <div class="product-item">
+        <div class="product-icon">📱</div>
+        <h3>Phones</h3>
+        <p>✓ Samsung, iPhone, Tecno</p>
+        <p>✓ Various Models</p>
+        <p>✓ Good Battery Life</p>
+        <p>✓ Clean & Original</p>
+        <div class="price">K8,000 - K80,000</div>
+        <button class="whatsapp-btn" onclick="orderProduct('Phone')">📱 Order via WhatsApp</button>
+      </div>
+
+      <!-- Accessories -->
+      <div class="product-item">
+        <div class="product-icon">🔌</div>
+        <h3>Accessories</h3>
+        <p>✓ Chargers & Cables</p>
+        <p>✓ RAM Modules</p>
+        <p>✓ Keyboards & Mouse</p>
+        <p>✓ Adapters & More</p>
+        <div class="price">K500 - K5,000</div>
+        <button class="whatsapp-btn" onclick="orderProduct('Accessories')">📱 Order via WhatsApp</button>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>✅ Why Choose Kwakwana Electronics?</h2>
+    <div class="features">
+      <div class="feature">
+        <strong>✓ Quality Guaranteed</strong>
+        <p>All devices tested & working</p>
+      </div>
+      <div class="feature">
+        <strong>✓ Fair Prices</strong>
+        <p>Best value for money</p>
+      </div>
+      <div class="feature">
+        <strong>✓ Free Delivery</strong>
+        <p>Within campus areas</p>
+      </div>
+      <div class="feature">
+        <strong>✓ Pay on Delivery</strong>
+        <p>Cash, Airtel Money, Mpamba</p>
+      </div>
+      <div class="feature">
+        <strong>✓ Fast Service</strong>
+        <p>1-2 hours delivery</p>
+      </div>
+      <div class="feature">
+        <strong>✓ Warranty</strong>
+        <p>On selected items</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="delivery-info">
+    <h3>🚚 Free Delivery Areas:</h3>
+    <p>📍 <strong>Area 36</strong> • <strong>Area 22</strong> • <strong>Area 24</strong></p>
+    <p>⏱️ Delivery within 1-2 hours after order confirmation</p>
+  </div>
+
+  <div class="card" id="contact">
+    <h2>📞 Contact Kwakwana Electronics</h2>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <strong>📱 WhatsApp</strong>
+        <a href="https://wa.me/265996279497">0996279497</a>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Click to chat instantly</p>
+      </div>
+      <div class="contact-card">
+        <strong>📧 Email</strong>
+        <a href="mailto:esauhoddam96@gmail.com">esauhoddam96@gmail.com</a>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Send us a message</p>
+      </div>
+      <div class="contact-card">
+        <strong>📞 Call/SMS</strong>
+        <a href="tel:+265996279497">0996279497</a>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Call or text us</p>
+      </div>
+      <div class="contact-card">
+        <strong>📍 Delivery Areas</strong>
+        <p style="margin-top: 0.5rem;">Area 36, 22, 24</p>
+        <p style="font-size: 0.9rem;">Luanar City Campus</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <h3>⚡ Kwakwana Electronics</h3>
+  <p>Your trusted source for quality second-hand electronics</p>
+  <p>📍 Serving Luanar City Campus - Area 36, 22, 24</p>
+  <p style="margin-top: 1rem; font-size: 0.9rem;">© 2026 Kwakwana Electronics - All Rights Reserved</p>
+</footer>
+
+<script>
+  function orderProduct(product) {
+    const msg = `Hello Kwakwana Electronics! I'm interested in a ${product}. Please send me available options and current prices. Thanks!`;
+    window.open(`https://wa.me/265996279497?text=${encodeURIComponent(msg)}`, '_blank');
+  }
+</script>
+</body>
+</html>
